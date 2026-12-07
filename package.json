@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:cart": "cucumber-js --require-module tsx/cjs --require \"features/**/*.ts\""
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Sherryy-7/Playwright-with-MCP.git"
