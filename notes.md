@@ -40,28 +40,42 @@ Working functionalities
 
 ## Prompt 5 - Write scripts for Test Cases in POM + Cucumber+Hybrid Framework
 Generate Playwright automation for All the Test Cases in :
-home-shopping-navigation-test-plan.md
+cart-page-test-plan.md
+
 Follow Page Object Model +Cucumber Framework + Hybrid Framework strictly:
+
 Put test scenarios/steps in the Feature Files.
+
 Put Code in Seperate Step definition folder.
 Create A runner file.
+
 Put ALL locators (XPath, CSS, Playwright locators, etc.) and page-specific
 actions/methods in the pages folder.
+
 NEVER write locators directly inside the test file.
+
 Put reusable/generic methods in the utils folder.
+
 Put custom/reusable Playwright fixtures in the fixtures folder.
+
 Generate/store Playwright extent reports in the reports folder.
+
 Reuse existing Page Objects, utilities, and fixtures wherever possible; don't
 create duplicates.
+
 Prefer Playwright recommended locators (getByRole, getByLabel, getByTestId, etc.)
 over XPath/CSS whenever possible.
+
 Follow Playwright best practices: auto-waiting, web-first assertions, no
 unnecessary waitForTimeout, reliable locators, clean async/await, and independent
 tests.
+
 Keep the test file clean and business-readable; it should only call Page Object
 methods and perform meaningful assertions.
+
 Inspect the existing project structure and follow its conventions before
 creating/modifying files.
+
 Each Test cases should get launched in Chrome
 
 Wright test cases in typescript language

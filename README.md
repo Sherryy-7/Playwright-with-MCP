@@ -52,6 +52,8 @@ Playwright-with-MCP/
 │   ├── home-shopping-navigation-test-plan.md
 │   └── login-test-plan.md
 ├── tests/
+│   ├── auth.setup.ts
+│   ├── auth-state.spec.ts
 │   ├── example.spec.ts
 │   └── seed.spec.ts
 ├── .gitignore
@@ -103,10 +105,21 @@ npx playwright install --with-deps
 
 ## Running Tests
 
+Set `SCRIPTEDQA_USERNAME` and `SCRIPTEDQA_PASSWORD` in the environment
+before running tests. The setup project logs in through the UI and saves
+the authenticated browser state to `playwright/.auth/user.json`, which is
+ignored by Git.
+
 Run the complete Playwright test suite:
 
 ``` bash
 npx playwright test
+```
+
+Run the cart Cucumber scenarios with the saved authenticated state:
+
+``` powershell
+node --import tsx .\node_modules\@cucumber\cucumber\bin\cucumber.js features\cart.feature --import features\support\world.ts --import features\support\hooks.ts --import features\step_definitions\cart.steps.ts --format progress --parallel 1
 ```
 
 Run a specific test file:
